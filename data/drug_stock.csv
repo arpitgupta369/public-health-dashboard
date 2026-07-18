@@ -1,0 +1,26 @@
+drug_name,district,warehouse,stock_on_hand,avg_monthly_consumption,reorder_level,unit
+Paracetamol 500mg,Bhopal,Bhopal RDW,182000,60000,90000,tablets
+ORS Sachets,Bhopal,Bhopal RDW,42000,18000,27000,sachets
+Amoxicillin 250mg,Bhopal,Bhopal RDW,58000,26000,39000,capsules
+Iron-Folic Acid,Bhopal,Bhopal RDW,21000,30000,45000,tablets
+Zinc Sulphate,Bhopal,Bhopal RDW,96000,22000,33000,tablets
+Paracetamol 500mg,Indore,Indore RDW,240000,72000,108000,tablets
+ORS Sachets,Indore,Indore RDW,15000,20000,30000,sachets
+Amoxicillin 250mg,Indore,Indore RDW,88000,31000,46500,capsules
+Iron-Folic Acid,Indore,Indore RDW,132000,34000,51000,tablets
+Insulin (Human),Indore,Indore RDW,3200,4800,7200,vials
+Paracetamol 500mg,Gwalior,Gwalior RDW,54000,48000,72000,tablets
+ORS Sachets,Gwalior,Gwalior RDW,28000,15000,22500,sachets
+Amoxicillin 250mg,Gwalior,Gwalior RDW,17000,24000,36000,capsules
+ARV (Anti-Rabies),Gwalior,Gwalior RDW,410,900,1350,vials
+Zinc Sulphate,Gwalior,Gwalior RDW,61000,18000,27000,tablets
+Paracetamol 500mg,Jabalpur,Jabalpur RDW,98000,45000,67500,tablets
+ORS Sachets,Jabalpur,Jabalpur RDW,33000,16000,24000,sachets
+Iron-Folic Acid,Jabalpur,Jabalpur RDW,9000,28000,42000,tablets
+Vitamin A Solution,Jabalpur,Jabalpur RDW,7400,3000,4500,bottles
+Insulin (Human),Jabalpur,Jabalpur RDW,6100,4200,6300,vials
+Paracetamol 500mg,Ujjain,Ujjain RDW,71000,38000,57000,tablets
+ORS Sachets,Ujjain,Ujjain RDW,19000,14000,21000,sachets
+Amoxicillin 250mg,Ujjain,Ujjain RDW,44000,20000,30000,capsules
+ARV (Anti-Rabies),Ujjain,Ujjain RDW,1600,750,1125,vials
+Zinc Sulphate,Ujjain,Ujjain RDW,12000,17000,25500,tablets

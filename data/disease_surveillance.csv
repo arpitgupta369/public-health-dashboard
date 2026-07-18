@@ -1,0 +1,49 @@
+week_ending,district,disease,cases
+2026-05-03,Bhopal,Dengue,12
+2026-05-10,Bhopal,Dengue,15
+2026-05-17,Bhopal,Dengue,19
+2026-05-24,Bhopal,Dengue,26
+2026-05-31,Bhopal,Dengue,34
+2026-06-07,Bhopal,Dengue,41
+2026-06-14,Bhopal,Dengue,53
+2026-06-21,Bhopal,Dengue,68
+2026-05-03,Bhopal,Malaria,8
+2026-05-10,Bhopal,Malaria,11
+2026-05-17,Bhopal,Malaria,9
+2026-05-24,Bhopal,Malaria,14
+2026-05-31,Bhopal,Malaria,17
+2026-06-07,Bhopal,Malaria,21
+2026-06-14,Bhopal,Malaria,20
+2026-06-21,Bhopal,Malaria,25
+2026-05-03,Indore,Dengue,9
+2026-05-10,Indore,Dengue,11
+2026-05-17,Indore,Dengue,14
+2026-05-24,Indore,Dengue,18
+2026-05-31,Indore,Dengue,22
+2026-06-07,Indore,Dengue,29
+2026-06-14,Indore,Dengue,38
+2026-06-21,Indore,Dengue,47
+2026-05-03,Indore,Acute Diarrheal Disease,31
+2026-05-10,Indore,Acute Diarrheal Disease,44
+2026-05-17,Indore,Acute Diarrheal Disease,58
+2026-05-24,Indore,Acute Diarrheal Disease,72
+2026-05-31,Indore,Acute Diarrheal Disease,66
+2026-06-07,Indore,Acute Diarrheal Disease,51
+2026-06-14,Indore,Acute Diarrheal Disease,39
+2026-06-21,Indore,Acute Diarrheal Disease,28
+2026-05-03,Gwalior,Malaria,15
+2026-05-10,Gwalior,Malaria,19
+2026-05-17,Gwalior,Malaria,24
+2026-05-24,Gwalior,Malaria,33
+2026-05-31,Gwalior,Malaria,45
+2026-06-07,Gwalior,Malaria,58
+2026-06-14,Gwalior,Malaria,71
+2026-06-21,Gwalior,Malaria,89
+2026-05-03,Jabalpur,Typhoid,6
+2026-05-10,Jabalpur,Typhoid,8
+2026-05-17,Jabalpur,Typhoid,7
+2026-05-24,Jabalpur,Typhoid,10
+2026-05-31,Jabalpur,Typhoid,13
+2026-06-07,Jabalpur,Typhoid,12
+2026-06-14,Jabalpur,Typhoid,16
+2026-06-21,Jabalpur,Typhoid,18
